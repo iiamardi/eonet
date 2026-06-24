@@ -1,16 +1,77 @@
-# React + Vite
+# 🌍 NASA EONET Events Tracker
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Live Demo
+(Live Demo)[https://eonet-alpha.vercel.app/]
 
-Currently, two official plugins are available:
+A React application that displays real-time natural events from NASA's EONET (Earth Observatory Natural Event Tracker) API.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Users can explore ongoing natural events such as wildfires, volcanic activity, severe storms, and other environmental events happening around the world.
 
-## React Compiler
+## 🚀 Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+* Fetches live data from the NASA EONET API
+* Displays natural events in responsive cards
+* Loading spinner while data is being fetched
+* React Router navigation
+* Custom React Hook for API requests
+* Responsive design for desktop and mobile devices
+* Event details including title, category, source, and date
 
-## Expanding the ESLint configuration
+## 🛠️ Technologies Used
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+* React
+* JavaScript (ES6+)
+* React Router
+* Axios
+* CSS3
+* NASA EONET API
+* Vite
+
+
+## ⚡ Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/yourusername/nasa-eonet-events-tracker.git
+```
+
+Navigate to the project folder:
+
+```bash
+cd nasa-eonet-events-tracker
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+## 🌎 API
+
+This project uses NASA's EONET API to retrieve real-time information about natural events occurring worldwide.
+
+## 🎯 Learning Goals
+
+This project was built to practice:
+
+* React Components
+* Props
+* State Management with useState
+* Side Effects with useEffect
+* Custom Hooks
+* API Integration
+* React Router
+* Responsive Design
+
+
+## 👨‍💻 Author
+
+Built by Ardi as part of a React learning journey.

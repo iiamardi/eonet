@@ -1,7 +1,7 @@
 # 🌍 NASA EONET Events Tracker
 
 ## Live Demo
-(Live Demo)[https://eonet-alpha.vercel.app/]
+[Live Demo](https://eonet-alpha.vercel.app/)
 
 A React application that displays real-time natural events from NASA's EONET (Earth Observatory Natural Event Tracker) API.
 
